@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marlowby | Explore Your City, One Box at a Time</title>
+  <link rel="icon" href="images/logo.png" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Indie+Flower&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+
+  <div class="min-h-screen flex flex-col bg-paper border-x-4 md:border-x-8 border-passport">
+    <div class="h-2 bg-tealbrand"></div>
+
+    <header class="sticky top-0 z-40 bg-paper border-b-2 border-tealbrand">
+      <div class="max-w-6xl mx-auto px-4 md:px-8 py-3 flex flex-wrap items-center justify-between gap-4">
+        <a href="index.html" class="flex flex-1 md:flex-none items-center gap-3">
+          <img class="w-12 h-12" src="images/logo.png" alt="Marlowby compass logo" />
+          <div>
+            <span class="block font-heading text-2xl font-bold leading-none">Marlowby</span>
+            <span class="block text-sm md:text-base font-bold text-horizon">Explore Your City, One Box at a Time</span>
+          </div>
+        </a>
+
+        <button class="md:hidden px-3 py-2 font-heading text-sm font-semibold bg-white border-2 border-tealbrand rounded-xl" onclick="toggleMenu()">☰ Menu</button>
+
+        <nav id="main-nav" class="main-nav">
+          <a href="index.html" class="nav-link active">Home</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="community.html" class="nav-link">Our Community</a>
+          <a href="subscription.html" class="nav-link">Subscription</a>
+          <a href="faqs.html" class="nav-link">FAQs</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 w-full max-w-6xl mx-auto px-4 md:px-8 py-10 md:py-14">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+        <div class="space-y-5">
+          <h1 class="page-title">
+            Welcome to Marlowby
+          </h1>
+          <p class="text-horizon font-bold text-2xl md:text-3xl">
+            Explore Your City, One Box at a Time
+          </p>
+          <p class="text-big">
+            Tired of the same routine? Every month, Marlowby sends a box packed with snacks, handmade goods, and cool finds from a different U.S. city straight to your door. Each crate supports independent makers and local community groups, so you can explore a new place without buying a plane ticket.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="subscription.html" class="inline-block bg-passport text-paper font-heading font-semibold py-3 px-6 rounded-2xl border-2 border-passport hover:opacity-90">Explore Subscription Plans</a>
+            <a href="community.html" class="inline-block px-6 py-3 font-heading font-semibold bg-white border-2 border-tealbrand rounded-2xl hover:bg-tealbrand/20">See Past City Drops</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="rounded-3xl overflow-hidden bg-white border-2 border-tealbrand">
+            <div class="h-72 p-4">
+              <img class="w-full h-full object-contain" src="images/home-box.png" alt="Marlowby box with a passport, a ticket, a map and landmarks" />
+            </div>
+            <div class="px-5 py-3 flex justify-between items-center border-t border-tealbrand bg-paper">
+              <span class="font-heading text-sm font-semibold">Monthly City Discovery Box</span>
+              <span class="text-sm font-bold text-horizon">Ships Monthly</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="divider my-14"></div>
+
+      <div class="text-center mb-10">
+        <h2 class="section-title">
+          What's Inside Each Box
+        </h2>
+      </div>
+
+      <div class="space-y-12">
+        <article class="card space-y-6">
+          <div class="space-y-3">
+            <h3 class="card-title">Local Products</h3>
+            <p class="text-big">
+              Every city has its own vibe, so every box feels different. We mix everyday favorites like hand poured candles and cozy blankets with fun surprises like indie streetwear, local vinyl, desk art, and regional snacks. Whether you love staying in, listening to new music, or collecting cool design pieces, there is something inside you will actually use.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-2">
+            <div class="info-box space-y-2">
+              <h4 class="box-title">Cozy Favorites</h4>
+              <p class="text-small">
+                Skincare, room scents, woven blankets, ceramic mugs, and hometown snacks that make a regular night in feel special.
+              </p>
+            </div>
+            <div class="info-box space-y-2">
+              <h4 class="box-title">Fun Surprises</h4>
+              <p class="text-small">Screen printed tees from local streetwear brands, indie comics, custom playing cards, disposable film cameras, and desk art.</p>
+            </div>
+            <div class="info-box space-y-2">
+              <h4 class="box-title">Senses &amp; Sound</h4>
+              <p class="text-small">
+                Locally pressed 7 inch records, custom scents, pour over coffee, and regional spice blends from neighborhood kitchens.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card space-y-6">
+          <div class="space-y-3">
+            <h3 class="card-title">Small Businesses</h3>
+            <p class="text-big">
+              Great cities are built by the people who run their neighborhood shops and community programs. That is why we partner with all kinds of local creators, from family owned bookbinders and young streetwear designers to youth nonprofits, refugee led maker groups, and neighborhood environmental teams. Every box helps small shops grow and funds real projects in the cities we feature.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-2 grid-cols-1 gap-5 pt-2">
+            <div class="info-box">
+              <h4 class="box-title mb-2">Longtime Local Makers</h4>
+              <p class="text-small">
+                Family run leather shops, independent bookstores, clay studios, and neighborhood candle makers.
+              </p>
+            </div>
+            <div class="info-box space-y-2">
+              <h4 class="box-title">New Creators</h4>
+              <p class="text-small">
+                Independent sneaker customizers, eco friendly tech accessory makers, indie board game designers, and neon workshops.
+              </p>
+            </div>
+            <div class="info-box space-y-2">
+              <h4 class="box-title">Community Nonprofits</h4>
+              <p class="text-small">
+                Youth mentorship studios, urban art collectives, and job training workshops where every item made helps fund local programs.
+              </p>
+            </div>
+            <div class="info-box space-y-2">
+              <h4 class="box-title">Meet the Founders</h4>
+              <p class="text-small">Every box includes story cards about the people behind each item, links to shop their stores directly, and Marlowby Passport stamps when you support small businesses in your own town.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card space-y-6">
+          <div class="space-y-3">
+            <h3 class="card-title">Cultural Experiences</h3>
+            <p class="text-big">
+              Culture is how a city lives, works, and hangs out. Each Marlowby box includes activities you can enjoy right away, like Sunday morning journal prompts, acoustic living room concerts, interactive city mystery games, street art tutorials, and even guest passes you can use if you visit in person.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 pt-2 gap-6">
+            <div class="info-box space-y-2">
+              <h4 class="box-title">At Home Activities</h4>
+              <p class="text-small">
+                City soundscapes, local book picks, indie radio streams, and step by step craft kits you can do at your own pace.
+              </p>
+            </div>
+            <div class="info-box space-y-2">
+              <h4 class="box-title">Interactive Access</h4>
+              <p class="text-small">Live virtual DJ sets, street art and photo workshops, city scavenger hunts, and physical "Golden Ticket" passes for free entry to indie galleries or music spots when you travel there.</p>
+            </div>
+            <div class="info-box">
+              <h4 class="box-title mb-2">Real Stories</h4>
+              <p class="text-small">
+                Interviews and Q&amp;As with local artists, historians, and community leaders that give you a closer look at each city.
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <footer class="mt-12 text-paper bg-passport border-t-4 border-tealbrand">
+      <div class="max-w-6xl mx-auto px-4 md:px-8 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+        <div>
+          <p class="font-heading text-2xl font-bold">Marlowby</p>
+          <p class="text-lg font-bold text-tealbrand">Explore Your City, One Box at a Time</p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-4 font-heading text-sm">
+          <a href="index.html" class="hover:text-tealbrand">Home</a>
+          <a href="about.html" class="hover:text-tealbrand">About</a>
+          <a href="community.html" class="hover:text-tealbrand">Our Community</a>
+          <a href="subscription.html" class="hover:text-tealbrand">Subscription</a>
+          <a class="hover:text-tealbrand" href="faqs.html">FAQs</a>
+          <a class="hover:text-tealbrand" href="contact.html">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/menu.js"></script>
+</body>
+</html>

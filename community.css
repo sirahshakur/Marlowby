@@ -1,0 +1,42 @@
+.city-tab {
+  font-family: "Fredoka", sans-serif;
+  font-weight: 600;
+  background-color: white;
+  border: 2px solid var(--tealbrand);
+  border-radius: 50px;
+  padding: 10px 20px;
+}
+
+.city-tab:hover {
+  background-color: var(--light-teal);
+}
+
+.city-tab.active {
+  background-color: var(--passport);
+  border-color: var(--passport);
+  color: var(--paper);
+}
+
+.check { color: var(--horizon); font-weight: bold; }
+
+.review-card {
+  background-color: white;
+  padding: 25px;
+  border: 2px solid var(--tealbrand);
+  border-radius: 15px;
+}
+
+.review-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.review-name {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+.review-stars {
+  color: var(--dustyred);
+  font-size: 1.1rem;
+}

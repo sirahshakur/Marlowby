@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Community | Marlowby</title>
+  <link rel="icon" href="images/logo.png" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Indie+Flower&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/community.css" />
+</head>
+<body>
+
+  <div class="min-h-screen flex flex-col bg-paper border-x-4 md:border-x-8 border-passport">
+    <div class="h-2 bg-tealbrand"></div>
+
+    <header class="sticky top-0 z-40 bg-paper border-b-2 border-tealbrand">
+      <div class="max-w-6xl mx-auto px-4 md:px-8 py-3 flex flex-wrap items-center justify-between gap-4">
+        <a href="index.html" class="flex flex-1 md:flex-none items-center gap-3">
+          <img class="w-12 h-12" src="images/logo.png" alt="Marlowby compass logo" />
+          <div>
+            <span class="block font-heading text-2xl font-bold leading-none">Marlowby</span>
+            <span class="block text-sm md:text-base font-bold text-horizon">Explore Your City, One Box at a Time</span>
+          </div>
+        </a>
+
+        <button class="md:hidden px-3 py-2 font-heading text-sm font-semibold bg-white border-2 border-tealbrand rounded-xl" onclick="toggleMenu()">☰ Menu</button>
+
+        <nav id="main-nav" class="main-nav">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="community.html" class="nav-link active">Our Community</a>
+          <a href="subscription.html" class="nav-link">Subscription</a>
+          <a href="faqs.html" class="nav-link">FAQs</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 w-full max-w-6xl mx-auto py-10 md:py-14 px-4 md:px-8">
+
+      <div class="text-center max-w-2xl mx-auto mb-8">
+        <h1 class="page-title mb-3">Explore Past City Drops</h1>
+        <p class="subtitle">
+          Pick a city below to see what came inside the box and who made it.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-3 mb-8">
+        <button id="tab-seattle" class="city-tab" onclick="showCity('seattle')">Seattle, WA</button>
+        <button id="tab-chicago" class="city-tab" onclick="showCity('chicago')">Chicago, IL</button>
+        <button id="tab-twincities" class="city-tab" onclick="showCity('twincities')">Twin Cities, MN</button>
+        <button id="tab-austin" class="city-tab" onclick="showCity('austin')">Austin, TX</button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 max-w-5xl mx-auto bg-white rounded-3xl border-2 border-tealbrand shadow-md overflow-hidden">
+        <div class="flex items-center justify-center p-4 border-b-2 md:border-b-0 md:border-r-2 border-tealbrand">
+          <img id="city-image" class="max-h-72" src="images/seattle.png" alt="" />
+        </div>
+        <div class="p-7 space-y-4">
+          <span id="city-tag" class="label bg-tealbrand/20 rounded-full py-1 px-3"></span>
+          <h3 id="city-name" class="card-title"></h3>
+          <p id="city-summary" class="text-mid"></p>
+          <div>
+            <h4 class="mb-2 text-lg font-bold text-tealbrand">Inside This Crate:</h4>
+            <ul id="city-items" class="space-y-1 text-lg"></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="divider my-14"></div>
+
+      <div class="text-center max-w-2xl mx-auto mb-8">
+        <h2 class="section-title">Reviews</h2>
+      </div>
+
+      <div id="reviews" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+      <div class="divider my-12"></div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+        <div class="space-y-4">
+          <h2 class="section-title">The Marlowby Shop</h2>
+          <p class="text-big">
+            Loved an item from an earlier box? You can restock your favorites from past cities directly from the makers and nonprofits we worked with. Every order keeps supporting those local creators.
+          </p>
+        </div>
+
+        <div class="bg-white p-2 h-72 rounded-3xl border-2 border-tealbrand overflow-hidden">
+          <img src="images/shop.png" alt="The Marlowby Shop" class="object-contain w-full h-full" />
+        </div>
+      </div>
+    </main>
+
+    <footer class="mt-12 text-paper bg-passport border-t-4 border-tealbrand">
+      <div class="max-w-6xl mx-auto px-4 md:px-8 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+        <div>
+          <p class="font-heading text-2xl font-bold">Marlowby</p>
+          <p class="text-lg font-bold text-tealbrand">Explore Your City, One Box at a Time</p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-4 font-heading text-sm">
+          <a href="index.html" class="hover:text-tealbrand">Home</a> <a href="about.html" class="hover:text-tealbrand">About</a>
+          <a href="community.html" class="hover:text-tealbrand">Our Community</a>
+          <a href="subscription.html" class="hover:text-tealbrand">Subscription</a>
+          <a href="faqs.html" class="hover:text-tealbrand">FAQs</a>
+          <a href="contact.html" class="hover:text-tealbrand">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/menu.js"></script>
+  <script src="js/community.js"></script>
+</body>
+</html>

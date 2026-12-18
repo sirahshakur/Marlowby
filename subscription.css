@@ -1,0 +1,49 @@
+.plan-card {
+  background-color: white;
+  border-radius: 25px;
+  border: 2px solid var(--tealbrand);
+  padding: 25px;
+}
+
+.plan-card.popular {
+  border-color: var(--passport);
+}
+
+.popular-badge {
+  background-color: var(--dustyred);
+  color: var(--paper);
+}
+
+.plan-list {
+  list-style: disc;
+  padding-left: 20px;
+  font-size: 1.1rem;
+  line-height: 1.4;
+}
+
+.plan-list li {
+  margin-bottom: 10px;
+}
+
+.step-number {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--passport);
+  color: var(--paper);
+  font-family: "Fredoka", sans-serif;
+  font-size: 1.1rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.step-number.teal {
+  background-color: var(--tealbrand);
+  color: var(--passport);
+}
+
+.step-number.green { background-color: var(--horizon); }
+.step-number.red { background-color: var(--dustyred); }

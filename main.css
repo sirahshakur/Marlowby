@@ -1,0 +1,136 @@
+:root {
+  --passport: #1E5394;
+  --tealbrand: #6ABDB7;
+  --horizon: #3BB19F;
+  --paper: #FFFAF5;
+  --dustyred: #DE4747;
+  --light-teal: #E1F2F1;
+}
+
+body {
+  font-family: "Indie Flower", cursive;
+  color: var(--passport);
+  background-color: var(--paper);
+}
+
+h1, h2, h3, h4, strong {
+  font-family: "Fredoka", sans-serif;
+}
+
+.main-nav {
+  display: none;
+}
+
+.main-nav.open {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.nav-link {
+  font-family: "Fredoka", sans-serif;
+  font-weight: 600;
+  padding: 8px 15px;
+  border-radius: 10px;
+}
+
+.nav-link:hover {
+  background-color: var(--light-teal);
+}
+.nav-link.active {
+  background-color: var(--passport);
+  color: var(--paper);
+}
+
+.page-title {
+  font-size: 2.2rem;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.section-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.card-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.small-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  font-family: "Fredoka", sans-serif;
+}
+
+.box-title, .subtitle {
+  color: var(--horizon);
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.text-big {
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+.text-mid {
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+.text-small {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.label {
+  font-family: "Fredoka", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--horizon);
+}
+
+.card {
+  padding: 30px;
+  background-color: #fff;
+  border-radius: 25px;
+  border: 2px solid var(--tealbrand);
+}
+
+.info-box {
+  background-color: var(--paper);
+  border: 1px solid var(--tealbrand);
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.divider { height: 2px; background-color: var(--tealbrand); }
+
+@media (min-width: 768px) {
+  .main-nav,
+  .main-nav.open {
+    display: flex;
+    flex-direction: row;
+    width: auto;
+  }
+
+  .nav-link {
+    font-size: 14px;
+  }
+
+  .page-title {
+    font-size: 3rem;
+  }
+
+  .section-title {
+    font-size: 2.2rem;
+  }
+
+  .text-big {
+    font-size: 1.5rem;
+  }
+}

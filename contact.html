@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Marlowby</title>
+  <link rel="icon" href="images/logo.png" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Indie+Flower&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+
+  <div class="min-h-screen flex flex-col bg-paper border-x-4 md:border-x-8 border-passport">
+    <div class="h-2 bg-tealbrand"></div>
+
+    <header class="sticky top-0 z-40 bg-paper border-b-2 border-tealbrand">
+      <div class="max-w-6xl mx-auto px-4 md:px-8 py-3 flex flex-wrap items-center justify-between gap-4">
+        <a href="index.html" class="flex items-center gap-3 flex-1 md:flex-none">
+          <img class="w-12 h-12" src="images/logo.png" alt="Marlowby compass logo" />
+          <div>
+            <span class="block font-heading text-2xl font-bold leading-none">Marlowby</span>
+            <span class="block text-sm md:text-base font-bold text-horizon">Explore Your City, One Box at a Time</span>
+          </div>
+        </a>
+
+        <button class="md:hidden bg-white border-2 border-tealbrand rounded-xl px-3 py-2 font-heading font-semibold text-sm" onclick="toggleMenu()">☰ Menu</button>
+
+        <nav id="main-nav" class="main-nav">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="community.html" class="nav-link">Our Community</a>
+          <a href="subscription.html" class="nav-link">Subscription</a>
+          <a href="faqs.html" class="nav-link">FAQs</a>
+          <a href="contact.html" class="nav-link active">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 w-full max-w-6xl mx-auto px-4 md:px-8 py-10 md:py-14">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <h1 class="page-title mb-3">Contact Us</h1>
+        <p class="subtitle">
+          Have a question about your box or want to suggest a small business or nonprofit in your city? Reach out below.
+        </p>
+      </div>
+
+      <div class="max-w-3xl mx-auto card space-y-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div>
+            <p class="label mb-2">Call or Text</p>
+            <p class="small-title">(123) 456-7890</p>
+            <p class="text-small mt-1">Monday - Friday, 9:00 AM - 6:00 PM CST</p>
+          </div>
+          <div>
+            <p class="label mb-2">Mailing Address</p>
+            <p class="text-mid">
+              <strong>Marlowby Discovery Co.</strong><br />
+              412 Explorer Way, Suite 200<br />
+              Austin, TX 78701
+            </p>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="space-y-2">
+          <p class="label">Email Directory</p>
+          <p class="text-mid"><strong>Subscriber Support:</strong> <a href="mailto:explore@marlowby.com" class="text-tealbrand underline hover:text-horizon">explore@marlowby.com</a></p>
+          <p class="text-mid"><strong>Makers &amp; Nonprofits:</strong> <a href="mailto:makers@marlowby.com" class="underline text-tealbrand hover:text-horizon">makers@marlowby.com</a></p>
+          <p class="text-mid"><strong>Press &amp; Collaborations:</strong> <a class="text-tealbrand underline hover:text-horizon" href="mailto:dispatch@marlowby.com">dispatch@marlowby.com</a></p>
+        </div>
+
+        <div class="divider"></div>
+
+        <div>
+          <p class="label mb-2">Follow Us</p>
+          <p class="text-mid">
+            <strong>Instagram:</strong> @marlowby •
+            <strong>TikTok:</strong> @marlowby •
+            <strong>Pinterest:</strong> @marlowby
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="mt-12 text-paper bg-passport border-t-4 border-tealbrand">
+      <div class="max-w-6xl mx-auto px-4 md:px-8 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+        <div>
+          <p class="font-heading text-2xl font-bold">Marlowby</p>
+          <p class="text-lg font-bold text-tealbrand">Explore Your City, One Box at a Time</p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-4 font-heading text-sm">
+          <a href="index.html" class="hover:text-tealbrand">Home</a>
+          <a href="about.html" class="hover:text-tealbrand">About</a>
+          <a href="community.html" class="hover:text-tealbrand">Our Community</a>
+          <a href="subscription.html" class="hover:text-tealbrand">Subscription</a>
+          <a href="faqs.html" class="hover:text-tealbrand">FAQs</a>
+          <a href="contact.html" class="hover:text-tealbrand">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/menu.js"></script>
+</body>
+</html>

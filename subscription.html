@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subscription | Marlowby</title>
+  <link rel="icon" href="images/logo.png" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Indie+Flower&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/subscription.css" />
+</head>
+<body>
+
+  <div class="min-h-screen flex flex-col bg-paper border-x-4 md:border-x-8 border-passport">
+    <div class="h-2 bg-tealbrand"></div>
+
+    <header class="sticky top-0 z-40 bg-paper border-b-2 border-tealbrand">
+      <div class="max-w-6xl mx-auto px-4 md:px-8 py-3 flex flex-wrap items-center justify-between gap-4">
+        <a href="index.html" class="flex flex-1 md:flex-none items-center gap-3">
+          <img class="w-12 h-12" src="images/logo.png" alt="Marlowby compass logo" />
+          <div>
+            <span class="block font-heading text-2xl font-bold leading-none">Marlowby</span>
+            <span class="block text-sm md:text-base font-bold text-horizon">Explore Your City, One Box at a Time</span>
+          </div>
+        </a>
+
+        <button class="md:hidden px-3 py-2 font-heading text-sm font-semibold bg-white border-2 border-tealbrand rounded-xl" onclick="toggleMenu()">☰ Menu</button>
+
+        <nav id="main-nav" class="main-nav">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="community.html" class="nav-link">Our Community</a>
+          <a href="subscription.html" class="nav-link active">Subscription</a>
+          <a href="faqs.html" class="nav-link">FAQs</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 w-full max-w-6xl mx-auto px-4 md:px-8 py-10 md:py-14">
+
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <h1 class="page-title mb-3">Subscription Plans</h1>
+        <p class="subtitle">
+          Pick the box size that fits your budget. Pause, skip a month, or switch plans anytime for free.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <article class="plan-card">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="label px-3 py-1 bg-tealbrand/20 rounded-full">Regular Plan</span>
+            <span class="small-title">$15/mo</span>
+          </div>
+          <h2 class="small-title mb-4">The Mini City Box</h2>
+          <ul class="plan-list">
+            <li>2 to 3 local items: a snack, coffee or tea packet, and a custom art print</li>
+            <li>A mini neighborhood zine paired with a local musician playlist</li>
+            <li>Digital Passport stamps toward your free bonus crate</li>
+          </ul>
+        </article>
+
+        <article class="plan-card">
+          <div class="flex justify-between items-center mb-3 gap-2">
+            <span class="label px-3 py-1 bg-tealbrand/20 rounded-full">Advanced Plan</span>
+            <span class="small-title">$25/mo</span>
+          </div>
+          <h2 class="small-title mb-4">The Explorer Box</h2>
+          <ul class="plan-list">
+            <li>4 to 5 full sized goods including pantry snacks, craft drinks, and lifestyle items</li>
+            <li>Our locals only guide to independent markets, music spots, and hangouts</li>
+            <li>10% off Shop restocks plus 2x Passport stamps on maker reviews</li>
+          </ul>
+        </article>
+
+        <article class="plan-card popular relative shadow-md">
+          <span class="absolute -top-3 right-5 label popular-badge rounded-full px-3 py-1">Most Popular</span>
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="label px-3 py-1 bg-tealbrand/20 rounded-full">Deluxe Plan</span>
+            <span class="small-title">$50/mo</span>
+          </div>
+          <h2 class="small-title mb-4">The Deluxe Box</h2>
+          <ul class="plan-list">
+            <li>6 to 7 full sized goods from local food makers, home shops, and artists</li>
+            <li>Live virtual sessions to cook with a local chef or join maker Q&amp;As, plus city voting</li>
+            <li>15% off Shop orders and free shipping every month</li>
+          </ul>
+        </article>
+
+        <article class="plan-card">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="label py-1 px-3 rounded-full bg-tealbrand/20">Premium Plan</span>
+            <span class="small-title">$100/mo</span>
+          </div>
+          <h2 class="small-title mb-4">The Premium Box</h2>
+          <ul class="plan-list">
+            <li>8 to 10 limited run pieces like ceramics, woven textiles, and local art</li>
+            <li>Keepsake city pin or patch, 1 on 1 trip planning, and annual trip giveaway entry</li>
+            <li>20% off Shop orders with priority shipping</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="divider my-14"></div>
+
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <h2 class="section-title mb-3">How It Works</h2>
+        <p class="subtitle">Four easy steps from picking your plan to earning Passport stamps.</p>
+      </div>
+
+      <div class="max-w-3xl mx-auto space-y-6">
+        <div class="flex items-start gap-4">
+          <span class="step-number">1</span>
+          <div>
+            <h3 class="small-title">Pick Your Plan</h3>
+            <p class="text-mid">Choose Regular ($15), Advanced ($25), Deluxe ($50), or Premium ($100) depending on how many items and virtual events you want each month.</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <span class="step-number teal">2</span>
+          <div>
+            <h3 class="small-title">Unbox a New City Every Month</h3>
+            <p class="text-mid">Your box arrives between the 10th and 15th of each month along with The Marlowby Dispatch guide and maker story cards.</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <span class="step-number green">3</span>
+          <div>
+            <h3 class="small-title">Try the Activities</h3>
+            <p class="text-mid">Listen to the city's indie playlist, test out a regional recipe, join a live maker Q&amp;A, or save your VIP passes for your next trip.</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <span class="step-number red">4</span>
+          <div>
+            <h3 class="small-title">Collect 10 Stamps for a Free Box</h3>
+            <p class="text-mid">Every review, challenge, or local small business check in adds a stamp to your Marlowby Passport. Hit 10 stamps and get a free bonus box.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="divider my-14"></div>
+
+      <div class="grid lg:grid-cols-2 grid-cols-1 items-center gap-10">
+        <div class="h-72 p-2 bg-white border-2 border-tealbrand rounded-3xl overflow-hidden">
+          <img class="w-full h-full object-contain" src="images/passport.png" alt="The Marlowby Passport" />
+        </div>
+        <div class="space-y-4">
+          <h2 class="section-title">The Marlowby Passport</h2>
+          <p class="text-big">
+            Every member gets a personal <strong>Marlowby Passport</strong> along with their box and <strong>The Marlowby Dispatch</strong> newsletter. Finish monthly challenges (like reviewing a maker, trying a recipe, or visiting a local shop in your town) to earn stamps. Once you collect <strong>10 stamps</strong>, you unlock a free limited edition bonus box!
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="bg-passport text-paper mt-12 border-t-4 border-tealbrand">
+      <div class="max-w-6xl mx-auto px-4 md:px-8 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+        <div>
+          <p class="font-heading text-2xl font-bold">Marlowby</p>
+          <p class="text-lg font-bold text-tealbrand">Explore Your City, One Box at a Time</p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-4 font-heading text-sm">
+          <a href="index.html" class="hover:text-tealbrand">Home</a>
+          <a href="about.html" class="hover:text-tealbrand">About</a>
+          <a href="community.html" class="hover:text-tealbrand">Our Community</a>
+          <a href="subscription.html" class="hover:text-tealbrand">Subscription</a>
+          <a href="faqs.html" class="hover:text-tealbrand">FAQs</a>
+          <a href="contact.html" class="hover:text-tealbrand">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/menu.js"></script>
+</body>
+</html>

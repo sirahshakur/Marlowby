@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | Marlowby</title>
+  <link rel="icon" href="images/logo.png" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Indie+Flower&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+
+  <div class="min-h-screen flex flex-col bg-paper border-x-4 md:border-x-8 border-passport">
+    <div class="h-2 bg-tealbrand"></div>
+
+    <header class="sticky top-0 z-40 bg-paper border-b-2 border-tealbrand">
+      <div class="flex flex-wrap items-center justify-between gap-4 max-w-6xl mx-auto py-3 px-4 md:px-8">
+        <a href="index.html" class="flex flex-1 md:flex-none items-center gap-3">
+          <img class="w-12 h-12" src="images/logo.png" alt="Marlowby compass logo" />
+          <div>
+            <span class="block font-heading text-2xl font-bold leading-none">Marlowby</span>
+            <span class="block text-sm md:text-base font-bold text-horizon">Explore Your City, One Box at a Time</span>
+          </div>
+        </a>
+
+        <button class="md:hidden px-3 py-2 font-heading text-sm font-semibold bg-white border-2 border-tealbrand rounded-xl" onclick="toggleMenu()">☰ Menu</button>
+
+        <nav id="main-nav" class="main-nav">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link active">About</a>
+          <a href="community.html" class="nav-link">Our Community</a>
+          <a href="subscription.html" class="nav-link">Subscription</a>
+          <a href="faqs.html" class="nav-link">FAQs</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 w-full max-w-6xl mx-auto px-4 md:px-8 py-10 md:py-14">
+      <div class="text-center max-w-3xl mx-auto py-4 space-y-12">
+        <h1 class="page-title">About</h1>
+
+        <div class="space-y-4">
+          <h2 class="card-title">Our Story</h2>
+          <p class="text-big text-left">
+            Travel changes how you see things, and Marlowby started with a simple idea: if you cannot easily hop on a plane or take a road trip, we can bring local city culture straight to your doorstep. What began as a way to explore from home grew into a community connecting curious people with creative neighborhoods while helping small shops reach new customers. Every month, we pack a new destination into a box filled with goods, activities, and maker stories.
+          </p>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="space-y-4">
+          <h2 class="card-title text-tealbrand">Our Mission</h2>
+          <p class="text-left text-big">
+            Our goal is to make exploring new cities fun and accessible from home. You should not have to travel across the country to discover local artists, small businesses, and neighborhood traditions. By partnering directly with makers and nonprofits, every box helps support the communities we feature.
+          </p>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="space-y-4">
+          <h2 class="card-title">Supporting Local Communities</h2>
+          <p class="text-big text-left">
+            We want every box to give back to the city it comes from. Marlowby buys directly from independent small businesses, neighborhood artists, youth nonprofits, and refugee led collectives. Through fair wholesale partnerships and our Marlowby Passport rewards, subscribers help keep local businesses going strong.
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="mt-12 text-paper bg-passport border-t-4 border-tealbrand">
+      <div class="max-w-6xl mx-auto px-4 md:px-8 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+        <div>
+          <p class="font-heading text-2xl font-bold">Marlowby</p>
+          <p class="text-lg font-bold text-tealbrand">Explore Your City, One Box at a Time</p>
+        </div>
+        <div class="font-heading text-sm flex flex-wrap gap-4 justify-center">
+          <a href="index.html" class="hover:text-tealbrand">Home</a>
+          <a href="about.html" class="hover:text-tealbrand">About</a>
+          <a href="community.html" class="hover:text-tealbrand">Our Community</a>
+          <a href="subscription.html" class="hover:text-tealbrand">Subscription</a>
+          <a href="faqs.html" class="hover:text-tealbrand">FAQs</a>
+          <a href="contact.html" class="hover:text-tealbrand">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/menu.js"></script>
+</body>
+</html>
